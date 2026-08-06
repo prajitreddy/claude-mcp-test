@@ -1,0 +1,7 @@
+# No statement data, derived ledgers or passwords in git.
+*.pdf
+out/
+ledger.csv
+analysis.json
+.venv/
+__pycache__/
